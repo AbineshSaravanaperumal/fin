@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-gray-950 text-gray-100 antialiased; }
+  ::-webkit-scrollbar { @apply w-1.5; }
+  ::-webkit-scrollbar-track { @apply bg-gray-900; }
+  ::-webkit-scrollbar-thumb { @apply bg-gray-700 rounded-full; }
+}
+
+@layer components {
+  .market-card {
+    @apply bg-gradient-to-br rounded-lg p-6 border transition-all hover:shadow-lg;
+  }
+  
+  .metric-badge {
+    @apply inline-block px-3 py-1 rounded-full text-sm font-medium;
+  }
+  
+  .sentiment-positive { @apply text-green-500; }
+  .sentiment-negative { @apply text-red-500; }
+  .sentiment-neutral { @apply text-gray-500; }
+  
+  .price-increase { @apply text-green-400; }
+  .price-decrease { @apply text-red-400; }
+  
+  .animate-pulse-soft {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+}

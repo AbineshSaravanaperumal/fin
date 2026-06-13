@@ -1,0 +1,33 @@
+# Ingestion
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml==5.2.2
+
+# PDF parsing
+PyMuPDF>=1.24.5
+pdfplumber==0.11.2
+
+# Chunking + embeddings
+langchain==0.2.11
+langchain-community==0.2.10
+langchain-text-splitters==0.2.2
+sentence-transformers==3.0.1
+
+# Vector DB
+chromadb==0.5.3
+
+# LLM
+groq==0.9.0
+
+# Backend
+fastapi==0.111.1
+uvicorn[standard]==0.30.3
+pydantic==2.8.2
+python-dotenv==1.0.1
+
+# Utilities
+tqdm==4.66.4
+
+# Real-time data integration
+yfinance>=0.2.32
+textblob>=0.17.1

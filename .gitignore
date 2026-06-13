@@ -1,0 +1,17 @@
+.env
+.env.example
+data/pdfs/
+data/chromadb/
+data/parsed/
+data/chunks/
+data/summaries/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+logs/*.log
+.venv/
+venv/
+*.egg-info/
+.DS_Store
